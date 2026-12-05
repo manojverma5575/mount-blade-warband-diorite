@@ -186,6 +186,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Mount & Blade: Warband · Updated 2026-12-04 · Shared under the MIT License*
+*Mount & Blade: Warband · Updated 2026-12-05 · Shared under the MIT License*
 
-<!-- updated 2026-12-04 -->
+<!-- updated 2026-12-05 -->
